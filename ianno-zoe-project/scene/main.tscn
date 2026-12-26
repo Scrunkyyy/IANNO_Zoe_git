@@ -1,0 +1,1364 @@
+[gd_scene format=3 uid="uid://cnt135mgvig60"]
+
+[ext_resource type="Script" uid="uid://6ub6o1s18ba7" path="res://scripts/main.gd" id="1_p1hux"]
+[ext_resource type="Texture2D" uid="uid://bhpx6okdrisrx" path="res://assets/background.png" id="2_of57s"]
+[ext_resource type="AudioStream" uid="uid://2iqw7vajm2k0" path="res://audio/sonican-sneaky-pizzicato-enchanted-mystery-loop-293655.mp3" id="3_b5f6u"]
+[ext_resource type="PackedScene" uid="uid://dh71ht4sqm7k3" path="res://scene/player.tscn" id="4_tqoya"]
+[ext_resource type="PackedScene" uid="uid://xdydgya08osj" path="res://scene/coin.tscn" id="5_k65ib"]
+[ext_resource type="FontFile" uid="uid://5fc6kl7wdybf" path="res://Fonts/Pixel Game.otf" id="6_wscrc"]
+[ext_resource type="Script" uid="uid://brtmwplmo0qmi" path="res://scripts/pause_menu.gd" id="7_mswub"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8566w"]
+size = Vector2(3927, 103)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mynhk"]
+size = Vector2(83.5, 1164)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4l2cp"]
+size = Vector2(85, 1165)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_l0i1o"]
+size = Vector2(3928, 83.25)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_k8s0p"]
+size = Vector2(159.74043, 19.73088)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_272bh"]
+load_path = "res://.godot/imported/dark_castle_tileset2.png-a65be067aaaa0b84aec7f673d5be056c.ctex"
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5vw27"]
+size = Vector2(67.999985, 19.73088)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_272bh"]
+size = Vector2(91.555595, 19.73088)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kek77"]
+size = Vector2(137.72269, 19.73088)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4c57u"]
+size = Vector2(47.055984, 19.73088)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_efxa6"]
+size = Vector2(46.19468, 19.73088)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_dg77c"]
+size = Vector2(24.444374, 19.73088)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_272bh"]
+bg_color = Color(0.20942885, 0.2094289, 0.20942876, 0.6)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5vw27"]
+bg_color = Color(0.64705884, 0.3529412, 0.827451, 0.20784314)
+
+[sub_resource type="Theme" id="Theme_7mycd"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ryguw"]
+bg_color = Color(0.64705884, 0.3529412, 0.827451, 0.4509804)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vivmo"]
+bg_color = Color(0.20784314, 0.20784314, 0.20784314, 0.6)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_d13ii"]
+bg_color = Color(0.64705884, 0.3529412, 0.827451, 0.20784314)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4c57u"]
+bg_color = Color(0.64705884, 0.3529412, 0.827451, 0.4509804)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8566w"]
+bg_color = Color(0.64705884, 0.3529412, 0.827451, 0.20784314)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_efxa6"]
+bg_color = Color(0.64705884, 0.3529412, 0.827451, 0.20784314)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dg77c"]
+bg_color = Color(0.64705884, 0.3529412, 0.827451, 0.20784314)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ycdy4"]
+bg_color = Color(0.64705884, 0.3529412, 0.827451, 0.20784314)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_w48qg"]
+bg_color = Color(0.64705884, 0.3529412, 0.827451, 0.4509804)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1u8w0"]
+bg_color = Color(0.20784314, 0.20784314, 0.20784314, 0.6)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_yaehf"]
+bg_color = Color(0.64705884, 0.3529412, 0.827451, 0.4509804)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_074og"]
+bg_color = Color(0.64705884, 0.3529412, 0.827451, 0.4509804)
+
+[node name="Main" type="Node2D" unique_id=814431883]
+script = ExtResource("1_p1hux")
+
+[node name="BackgroundParallax" type="Parallax2D" parent="." unique_id=1500070805]
+limit_begin = Vector2(0, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="BackgroundParallax" unique_id=909191108]
+position = Vector2(960, 540)
+texture = ExtResource("2_of57s")
+
+[node name="Sprite2D2" type="Sprite2D" parent="BackgroundParallax" unique_id=2124254530]
+position = Vector2(960, 540)
+texture = ExtResource("2_of57s")
+
+[node name="Background" type="TextureRect" parent="." unique_id=381707079]
+offset_left = 1920.0
+offset_right = 3840.0
+offset_bottom = 1080.0
+texture = ExtResource("2_of57s")
+
+[node name="GameMusic" type="AudioStreamPlayer" parent="." unique_id=716838828]
+stream = ExtResource("3_b5f6u")
+volume_db = -10.0
+autoplay = true
+
+[node name="LevelLimits" type="StaticBody2D" parent="." unique_id=557786045]
+position = Vector2(500, 400)
+
+[node name="Ground" type="CollisionShape2D" parent="LevelLimits" unique_id=1975096072]
+position = Vector2(1462.5, 629.5)
+shape = SubResource("RectangleShape2D_8566w")
+debug_color = Color(0.83564645, 0.29494438, 0.645607, 0.41960785)
+
+[node name="RightWall" type="CollisionShape2D" parent="LevelLimits" unique_id=1663831089]
+position = Vector2(3382, 95)
+shape = SubResource("RectangleShape2D_mynhk")
+debug_color = Color(0.8352941, 0.29411766, 0.64705884, 0.41960785)
+
+[node name="LeftWall" type="CollisionShape2D" parent="LevelLimits" unique_id=583735325]
+position = Vector2(-542.5, 98.5)
+shape = SubResource("RectangleShape2D_4l2cp")
+debug_color = Color(0.8352941, 0.29411766, 0.64705884, 0.41960785)
+
+[node name="TopWall" type="CollisionShape2D" parent="LevelLimits" unique_id=1441352505]
+position = Vector2(1464, -442.375)
+shape = SubResource("RectangleShape2D_l0i1o")
+debug_color = Color(0.8352941, 0.29411766, 0.64705884, 0.41960785)
+
+[node name="Player" parent="." unique_id=1512198309 instance=ExtResource("4_tqoya")]
+position = Vector2(94, 913)
+scale = Vector2(3, 3)
+jump_velocity = -500.0
+
+[node name="Camera2D" type="Camera2D" parent="Player" unique_id=1034652960]
+limit_left = 1
+limit_top = 0
+limit_right = 3840
+limit_bottom = 1080
+
+[node name="platform1" type="StaticBody2D" parent="." unique_id=1117289782]
+position = Vector2(459.99997, 797)
+scale = Vector2(1.5, 1.5)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="platform1" unique_id=427743909]
+position = Vector2(-29.221283, 50.262817)
+scale = Vector2(1.5, 1.5)
+shape = SubResource("RectangleShape2D_k8s0p")
+
+[node name="DarkCastleTileset2" type="Sprite2D" parent="platform1" unique_id=363254555]
+position = Vector2(-131.99998, 49.99996)
+scale = Vector2(0.74999976, 0.65248275)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="DarkCastleTileset3" type="Sprite2D" parent="platform1" unique_id=1736694180]
+position = Vector2(38, 49.99994)
+scale = Vector2(0.74999976, 0.65248275)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="DarkCastleTileset8" type="Sprite2D" parent="platform1" unique_id=674170564]
+position = Vector2(73.33333, 50.00002)
+scale = Vector2(0.74999976, 0.65248275)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="DarkCastleTileset4" type="Sprite2D" parent="platform1" unique_id=1851621591]
+position = Vector2(4.6666718, 50.000107)
+scale = Vector2(0.74999976, 0.65248275)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="DarkCastleTileset5" type="Sprite2D" parent="platform1" unique_id=1572567785]
+position = Vector2(-29.999985, 49.99997)
+scale = Vector2(0.74999976, 0.65248275)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="DarkCastleTileset6" type="Sprite2D" parent="platform1" unique_id=5540113]
+position = Vector2(-64.66666, 49.99997)
+scale = Vector2(0.74999976, 0.65248275)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="DarkCastleTileset7" type="Sprite2D" parent="platform1" unique_id=363895837]
+position = Vector2(-98.66669, 49.99997)
+scale = Vector2(0.74999976, 0.65248275)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="platform2" type="StaticBody2D" parent="." unique_id=1278832283]
+position = Vector2(810, 707)
+scale = Vector2(1.5, 1.5)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="platform2" unique_id=199182141]
+position = Vector2(60.94403, 41.201813)
+scale = Vector2(1.5, 1.5)
+shape = SubResource("RectangleShape2D_k8s0p")
+
+[node name="Node2D" type="Node2D" parent="platform2" unique_id=63145358]
+position = Vector2(-37, 41.5)
+scale = Vector2(0.75, 0.65)
+
+[node name="DarkCastleTileset2" type="Sprite2D" parent="platform2/Node2D" unique_id=532874765]
+position = Vector2(-6.222107, -1.0256348)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="DarkCastleTileset3" type="Sprite2D" parent="platform2/Node2D" unique_id=963243642]
+position = Vector2(220.44452, -1.0256348)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="DarkCastleTileset8" type="Sprite2D" parent="platform2/Node2D" unique_id=2139287736]
+position = Vector2(267.55573, -1.0255127)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="DarkCastleTileset4" type="Sprite2D" parent="platform2/Node2D" unique_id=1692734737]
+position = Vector2(176.00006, -1.0255127)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="DarkCastleTileset5" type="Sprite2D" parent="platform2/Node2D" unique_id=1086419709]
+position = Vector2(129.7779, -1.0256348)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="DarkCastleTileset6" type="Sprite2D" parent="platform2/Node2D" unique_id=1001146390]
+position = Vector2(83.555664, -1.0256348)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="DarkCastleTileset7" type="Sprite2D" parent="platform2/Node2D" unique_id=1022079629]
+position = Vector2(38.22229, -1.0256348)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="platform3" type="StaticBody2D" parent="." unique_id=2116877479]
+position = Vector2(1096, 750)
+scale = Vector2(1.5, 1.5)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="platform3" unique_id=1772790444]
+position = Vector2(234.66669, 50.666687)
+scale = Vector2(1.5, 1.5)
+shape = SubResource("RectangleShape2D_k8s0p")
+
+[node name="Node2D2" type="Node2D" parent="platform3" unique_id=1174389946]
+position = Vector2(-244.66669, 2.666687)
+scale = Vector2(0.75, 0.65)
+
+[node name="DarkCastleTileset2" type="Sprite2D" parent="platform3/Node2D2" unique_id=1020305427]
+position = Vector2(502.6667, 74.52563)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="DarkCastleTileset3" type="Sprite2D" parent="platform3/Node2D2" unique_id=1256291111]
+position = Vector2(729.3333, 74.52563)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="DarkCastleTileset8" type="Sprite2D" parent="platform3/Node2D2" unique_id=955549548]
+position = Vector2(776.4445, 74.52575)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="DarkCastleTileset4" type="Sprite2D" parent="platform3/Node2D2" unique_id=1681287423]
+position = Vector2(684.88885, 74.52575)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="DarkCastleTileset5" type="Sprite2D" parent="platform3/Node2D2" unique_id=536593421]
+position = Vector2(638.6667, 74.52563)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="DarkCastleTileset6" type="Sprite2D" parent="platform3/Node2D2" unique_id=583476207]
+position = Vector2(592.44446, 74.52563)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="DarkCastleTileset7" type="Sprite2D" parent="platform3/Node2D2" unique_id=1632010663]
+position = Vector2(547.1111, 74.52563)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="platform4" type="StaticBody2D" parent="." unique_id=309361503]
+position = Vector2(1719, 544)
+scale = Vector2(1.5, 1.5)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="platform4" unique_id=2018439781]
+position = Vector2(234.66669, 50.666687)
+scale = Vector2(1.5, 1.5)
+shape = SubResource("RectangleShape2D_k8s0p")
+
+[node name="Node2D2" type="Node2D" parent="platform4" unique_id=951655213]
+position = Vector2(-244.66669, 2.666687)
+scale = Vector2(0.75, 0.65)
+
+[node name="DarkCastleTileset2" type="Sprite2D" parent="platform4/Node2D2" unique_id=1406242377]
+position = Vector2(502.6667, 74.52563)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="DarkCastleTileset3" type="Sprite2D" parent="platform4/Node2D2" unique_id=1384658944]
+position = Vector2(729.3333, 74.52563)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="DarkCastleTileset8" type="Sprite2D" parent="platform4/Node2D2" unique_id=1089355163]
+position = Vector2(776.4445, 74.52575)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="DarkCastleTileset4" type="Sprite2D" parent="platform4/Node2D2" unique_id=1770560555]
+position = Vector2(684.88885, 74.52575)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="DarkCastleTileset5" type="Sprite2D" parent="platform4/Node2D2" unique_id=2054877739]
+position = Vector2(638.6667, 74.52563)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="DarkCastleTileset6" type="Sprite2D" parent="platform4/Node2D2" unique_id=855556646]
+position = Vector2(592.44446, 74.52563)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="DarkCastleTileset7" type="Sprite2D" parent="platform4/Node2D2" unique_id=1547925260]
+position = Vector2(547.1111, 74.52563)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="platform5" type="StaticBody2D" parent="." unique_id=1970800580]
+position = Vector2(1502, 638)
+scale = Vector2(1.5, 1.5)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="platform5" unique_id=193285079]
+position = Vector2(166, 50.666656)
+scale = Vector2(1.5, 1.5)
+shape = SubResource("RectangleShape2D_5vw27")
+
+[node name="Node2D2" type="Node2D" parent="platform5" unique_id=733016245]
+position = Vector2(-244.66669, 2.666687)
+scale = Vector2(0.75, 0.65)
+
+[node name="DarkCastleTileset2" type="Sprite2D" parent="platform5/Node2D2" unique_id=1595006814]
+position = Vector2(502.6667, 74.52563)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="DarkCastleTileset6" type="Sprite2D" parent="platform5/Node2D2" unique_id=752544776]
+position = Vector2(592.44446, 74.52563)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="DarkCastleTileset7" type="Sprite2D" parent="platform5/Node2D2" unique_id=1446586968]
+position = Vector2(547.1111, 74.52563)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="platform6" type="StaticBody2D" parent="." unique_id=1130865870]
+position = Vector2(1173, 530)
+scale = Vector2(1.5, 1.5)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="platform6" unique_id=1197822074]
+position = Vector2(183.33331, 50.666656)
+scale = Vector2(1.5, 1.5)
+shape = SubResource("RectangleShape2D_272bh")
+
+[node name="Node2D2" type="Node2D" parent="platform6" unique_id=355880232]
+position = Vector2(-244.66669, 2.666687)
+scale = Vector2(0.75, 0.65)
+
+[node name="DarkCastleTileset2" type="Sprite2D" parent="platform6/Node2D2" unique_id=1637723643]
+position = Vector2(502.6667, 74.52563)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="DarkCastleTileset6" type="Sprite2D" parent="platform6/Node2D2" unique_id=1499940758]
+position = Vector2(592.44446, 74.52563)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="DarkCastleTileset8" type="Sprite2D" parent="platform6/Node2D2" unique_id=362138532]
+position = Vector2(638.6666, 74.525635)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="DarkCastleTileset7" type="Sprite2D" parent="platform6/Node2D2" unique_id=844027048]
+position = Vector2(547.1111, 74.52563)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="platform7" type="StaticBody2D" parent="." unique_id=983376796]
+position = Vector2(1122, 429.00006)
+scale = Vector2(1.5, 1.5)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="platform7" unique_id=779141499]
+position = Vector2(-12.708008, 50.262817)
+scale = Vector2(1.5, 1.5)
+shape = SubResource("RectangleShape2D_kek77")
+
+[node name="DarkCastleTileset3" type="Sprite2D" parent="platform7" unique_id=511380783]
+position = Vector2(38, 49.99994)
+scale = Vector2(0.74999976, 0.65248275)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="DarkCastleTileset8" type="Sprite2D" parent="platform7" unique_id=1101201151]
+position = Vector2(73.33333, 50.00002)
+scale = Vector2(0.74999976, 0.65248275)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="DarkCastleTileset4" type="Sprite2D" parent="platform7" unique_id=768213166]
+position = Vector2(4.6666718, 50.000107)
+scale = Vector2(0.74999976, 0.65248275)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="DarkCastleTileset5" type="Sprite2D" parent="platform7" unique_id=37727612]
+position = Vector2(-29.999985, 49.99997)
+scale = Vector2(0.74999976, 0.65248275)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="DarkCastleTileset6" type="Sprite2D" parent="platform7" unique_id=515069538]
+position = Vector2(-64.66666, 49.99997)
+scale = Vector2(0.74999976, 0.65248275)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="DarkCastleTileset7" type="Sprite2D" parent="platform7" unique_id=872741499]
+position = Vector2(-98.66669, 49.99997)
+scale = Vector2(0.74999976, 0.65248275)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="platform8" type="StaticBody2D" parent="." unique_id=1730161021]
+position = Vector2(743, 311.00003)
+scale = Vector2(1.5, 1.5)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="platform8" unique_id=2144228024]
+position = Vector2(55.292023, 50.262833)
+scale = Vector2(1.5, 1.5)
+shape = SubResource("RectangleShape2D_4c57u")
+
+[node name="DarkCastleTileset3" type="Sprite2D" parent="platform8" unique_id=1371236536]
+position = Vector2(38, 49.99994)
+scale = Vector2(0.74999976, 0.65248275)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="DarkCastleTileset8" type="Sprite2D" parent="platform8" unique_id=1423452147]
+position = Vector2(73.33333, 50.00002)
+scale = Vector2(0.74999976, 0.65248275)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="platform9" type="StaticBody2D" parent="." unique_id=1581258392]
+position = Vector2(743, 311.00003)
+scale = Vector2(1.5, 1.5)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="platform9" unique_id=504302995]
+position = Vector2(-81.31271, 19.333313)
+scale = Vector2(1.5, 1.5)
+shape = SubResource("RectangleShape2D_efxa6")
+
+[node name="DarkCastleTileset6" type="Sprite2D" parent="platform9" unique_id=96243313]
+position = Vector2(-64.66666, 19.333298)
+scale = Vector2(0.74999976, 0.65248275)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="DarkCastleTileset7" type="Sprite2D" parent="platform9" unique_id=1487048219]
+position = Vector2(-98.66669, 19.333298)
+scale = Vector2(0.74999976, 0.65248275)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="platform10" type="StaticBody2D" parent="." unique_id=799181676]
+position = Vector2(2141, 748)
+scale = Vector2(1.5, 1.5)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="platform10" unique_id=506558174]
+position = Vector2(166, 50.666656)
+scale = Vector2(1.5, 1.5)
+shape = SubResource("RectangleShape2D_5vw27")
+
+[node name="Node2D2" type="Node2D" parent="platform10" unique_id=900035059]
+position = Vector2(-244.66669, 2.666687)
+scale = Vector2(0.75, 0.65)
+
+[node name="DarkCastleTileset2" type="Sprite2D" parent="platform10/Node2D2" unique_id=443849268]
+position = Vector2(502.6667, 74.52563)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="DarkCastleTileset6" type="Sprite2D" parent="platform10/Node2D2" unique_id=413792727]
+position = Vector2(592.44446, 74.52563)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="DarkCastleTileset7" type="Sprite2D" parent="platform10/Node2D2" unique_id=355466006]
+position = Vector2(547.1111, 74.52563)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="platform11" type="StaticBody2D" parent="." unique_id=1339159123]
+position = Vector2(2349, 658)
+scale = Vector2(1.5, 1.5)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="platform11" unique_id=1699006496]
+position = Vector2(166, 50.666656)
+scale = Vector2(1.5, 1.5)
+shape = SubResource("RectangleShape2D_5vw27")
+
+[node name="Node2D2" type="Node2D" parent="platform11" unique_id=755145879]
+position = Vector2(-244.66669, 2.666687)
+scale = Vector2(0.75, 0.65)
+
+[node name="DarkCastleTileset2" type="Sprite2D" parent="platform11/Node2D2" unique_id=159366897]
+position = Vector2(502.6667, 74.52563)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="DarkCastleTileset6" type="Sprite2D" parent="platform11/Node2D2" unique_id=1419627082]
+position = Vector2(592.44446, 74.52563)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="DarkCastleTileset7" type="Sprite2D" parent="platform11/Node2D2" unique_id=1422230108]
+position = Vector2(547.1111, 74.52563)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="platform12" type="StaticBody2D" parent="." unique_id=1378768247]
+position = Vector2(2136, 434)
+scale = Vector2(1.5, 1.5)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="platform12" unique_id=375861528]
+position = Vector2(166, 50.666656)
+scale = Vector2(1.5, 1.5)
+shape = SubResource("RectangleShape2D_5vw27")
+
+[node name="Node2D2" type="Node2D" parent="platform12" unique_id=53516180]
+position = Vector2(-244.66669, 2.666687)
+scale = Vector2(0.75, 0.65)
+
+[node name="DarkCastleTileset2" type="Sprite2D" parent="platform12/Node2D2" unique_id=52098957]
+position = Vector2(502.6667, 74.52563)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="DarkCastleTileset6" type="Sprite2D" parent="platform12/Node2D2" unique_id=2056391278]
+position = Vector2(592.44446, 74.52563)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="DarkCastleTileset7" type="Sprite2D" parent="platform12/Node2D2" unique_id=2038166112]
+position = Vector2(547.1111, 74.52563)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="platform13" type="StaticBody2D" parent="." unique_id=1462689858]
+position = Vector2(2442, 355)
+scale = Vector2(1.5, 1.5)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="platform13" unique_id=279659711]
+position = Vector2(234.66669, 50.666687)
+scale = Vector2(1.5, 1.5)
+shape = SubResource("RectangleShape2D_k8s0p")
+
+[node name="Node2D2" type="Node2D" parent="platform13" unique_id=784315456]
+position = Vector2(-244.66669, 2.666687)
+scale = Vector2(0.75, 0.65)
+
+[node name="DarkCastleTileset2" type="Sprite2D" parent="platform13/Node2D2" unique_id=2054754064]
+position = Vector2(502.6667, 74.52563)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="DarkCastleTileset3" type="Sprite2D" parent="platform13/Node2D2" unique_id=991280813]
+position = Vector2(729.3333, 74.52563)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="DarkCastleTileset8" type="Sprite2D" parent="platform13/Node2D2" unique_id=168802762]
+position = Vector2(776.4445, 74.52575)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="DarkCastleTileset4" type="Sprite2D" parent="platform13/Node2D2" unique_id=1155124858]
+position = Vector2(684.88885, 74.52575)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="DarkCastleTileset5" type="Sprite2D" parent="platform13/Node2D2" unique_id=866868435]
+position = Vector2(638.6667, 74.52563)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="DarkCastleTileset6" type="Sprite2D" parent="platform13/Node2D2" unique_id=429724470]
+position = Vector2(592.44446, 74.52563)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="DarkCastleTileset7" type="Sprite2D" parent="platform13/Node2D2" unique_id=1043834667]
+position = Vector2(547.1111, 74.52563)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="platform14" type="StaticBody2D" parent="." unique_id=582086322]
+position = Vector2(1494, 226)
+scale = Vector2(1.5, 1.5)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="platform14" unique_id=360312184]
+position = Vector2(234.66669, 50.666687)
+scale = Vector2(1.5, 1.5)
+shape = SubResource("RectangleShape2D_k8s0p")
+
+[node name="Node2D2" type="Node2D" parent="platform14" unique_id=822309116]
+position = Vector2(-244.66669, 2.666687)
+scale = Vector2(0.75, 0.65)
+
+[node name="DarkCastleTileset2" type="Sprite2D" parent="platform14/Node2D2" unique_id=1839064757]
+position = Vector2(502.6667, 74.52563)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="DarkCastleTileset3" type="Sprite2D" parent="platform14/Node2D2" unique_id=1991863403]
+position = Vector2(729.3333, 74.52563)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="DarkCastleTileset8" type="Sprite2D" parent="platform14/Node2D2" unique_id=964929796]
+position = Vector2(776.4445, 74.52575)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="DarkCastleTileset4" type="Sprite2D" parent="platform14/Node2D2" unique_id=95607665]
+position = Vector2(684.88885, 74.52575)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="DarkCastleTileset5" type="Sprite2D" parent="platform14/Node2D2" unique_id=1044465077]
+position = Vector2(638.6667, 74.52563)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="DarkCastleTileset6" type="Sprite2D" parent="platform14/Node2D2" unique_id=1764170897]
+position = Vector2(592.44446, 74.52563)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="DarkCastleTileset7" type="Sprite2D" parent="platform14/Node2D2" unique_id=1073103554]
+position = Vector2(547.1111, 74.52563)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="platform15" type="StaticBody2D" parent="." unique_id=2040479899]
+position = Vector2(2066, 331)
+scale = Vector2(1.5, 1.5)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="platform15" unique_id=86018119]
+position = Vector2(55.292023, 50.262833)
+scale = Vector2(1.5, 1.5)
+shape = SubResource("RectangleShape2D_4c57u")
+
+[node name="DarkCastleTileset3" type="Sprite2D" parent="platform15" unique_id=1356952641]
+position = Vector2(38, 49.99994)
+scale = Vector2(0.74999976, 0.65248275)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="DarkCastleTileset8" type="Sprite2D" parent="platform15" unique_id=734188481]
+position = Vector2(73.33333, 50.00002)
+scale = Vector2(0.74999976, 0.65248275)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="platform16" type="StaticBody2D" parent="." unique_id=630537673]
+position = Vector2(2678, 790)
+scale = Vector2(1.5, 1.5)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="platform16" unique_id=1531217477]
+position = Vector2(55.292023, 50.262833)
+scale = Vector2(1.5, 1.5)
+shape = SubResource("RectangleShape2D_4c57u")
+
+[node name="DarkCastleTileset3" type="Sprite2D" parent="platform16" unique_id=2036771956]
+position = Vector2(38, 49.99994)
+scale = Vector2(0.74999976, 0.65248275)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="DarkCastleTileset8" type="Sprite2D" parent="platform16" unique_id=1651864325]
+position = Vector2(73.33333, 50.00002)
+scale = Vector2(0.74999976, 0.65248275)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="platform17" type="StaticBody2D" parent="." unique_id=388925253]
+position = Vector2(2975, 267)
+scale = Vector2(1.5, 1.5)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="platform17" unique_id=1823209692]
+position = Vector2(55.292023, 50.262833)
+scale = Vector2(1.5, 1.5)
+shape = SubResource("RectangleShape2D_4c57u")
+
+[node name="DarkCastleTileset3" type="Sprite2D" parent="platform17" unique_id=1297468000]
+position = Vector2(38, 49.99994)
+scale = Vector2(0.74999976, 0.65248275)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="DarkCastleTileset8" type="Sprite2D" parent="platform17" unique_id=1447677327]
+position = Vector2(73.33333, 50.00002)
+scale = Vector2(0.74999976, 0.65248275)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="platform19" type="StaticBody2D" parent="." unique_id=2143190594]
+position = Vector2(3164.0002, 219)
+scale = Vector2(1.5, 1.5)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="platform19" unique_id=1599694863]
+position = Vector2(234.66669, 50.666687)
+scale = Vector2(1.5, 1.5)
+shape = SubResource("RectangleShape2D_k8s0p")
+
+[node name="Node2D2" type="Node2D" parent="platform19" unique_id=248531437]
+position = Vector2(-244.66669, 2.666687)
+scale = Vector2(0.75, 0.65)
+
+[node name="DarkCastleTileset2" type="Sprite2D" parent="platform19/Node2D2" unique_id=74532099]
+position = Vector2(502.6667, 74.52563)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="DarkCastleTileset3" type="Sprite2D" parent="platform19/Node2D2" unique_id=868450901]
+position = Vector2(729.3333, 74.52563)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="DarkCastleTileset8" type="Sprite2D" parent="platform19/Node2D2" unique_id=1002989956]
+position = Vector2(776.4445, 74.52575)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="DarkCastleTileset4" type="Sprite2D" parent="platform19/Node2D2" unique_id=910067339]
+position = Vector2(684.88885, 74.52575)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="DarkCastleTileset5" type="Sprite2D" parent="platform19/Node2D2" unique_id=1863225406]
+position = Vector2(638.6667, 74.52563)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="DarkCastleTileset6" type="Sprite2D" parent="platform19/Node2D2" unique_id=597344210]
+position = Vector2(592.44446, 74.52563)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="DarkCastleTileset7" type="Sprite2D" parent="platform19/Node2D2" unique_id=832316373]
+position = Vector2(547.1111, 74.52563)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="platform20" type="StaticBody2D" parent="." unique_id=1533488997]
+position = Vector2(3512.0002, 112.00001)
+scale = Vector2(1.5, 1.5)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="platform20" unique_id=237326783]
+position = Vector2(166, 50.666656)
+scale = Vector2(1.5, 1.5)
+shape = SubResource("RectangleShape2D_5vw27")
+
+[node name="Node2D2" type="Node2D" parent="platform20" unique_id=360025948]
+position = Vector2(-244.66669, 2.666687)
+scale = Vector2(0.75, 0.65)
+
+[node name="DarkCastleTileset2" type="Sprite2D" parent="platform20/Node2D2" unique_id=391315658]
+position = Vector2(502.6667, 74.52563)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="DarkCastleTileset6" type="Sprite2D" parent="platform20/Node2D2" unique_id=344560649]
+position = Vector2(592.44446, 74.52563)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="DarkCastleTileset7" type="Sprite2D" parent="platform20/Node2D2" unique_id=204973715]
+position = Vector2(547.1111, 74.52563)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="platform21" type="StaticBody2D" parent="." unique_id=1182191056]
+position = Vector2(3227, 493)
+scale = Vector2(1.5, 1.5)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="platform21" unique_id=1804343929]
+position = Vector2(166, 50.666656)
+scale = Vector2(1.5, 1.5)
+shape = SubResource("RectangleShape2D_5vw27")
+
+[node name="Node2D2" type="Node2D" parent="platform21" unique_id=1449457820]
+position = Vector2(-244.66669, 2.666687)
+scale = Vector2(0.75, 0.65)
+
+[node name="DarkCastleTileset2" type="Sprite2D" parent="platform21/Node2D2" unique_id=1739366391]
+position = Vector2(502.6667, 74.52563)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="DarkCastleTileset6" type="Sprite2D" parent="platform21/Node2D2" unique_id=1378603778]
+position = Vector2(592.44446, 74.52563)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="DarkCastleTileset7" type="Sprite2D" parent="platform21/Node2D2" unique_id=2081193404]
+position = Vector2(547.1111, 74.52563)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="platform22" type="StaticBody2D" parent="." unique_id=1611593112]
+position = Vector2(2724, 718)
+scale = Vector2(1.5, 1.5)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="platform22" unique_id=962589830]
+position = Vector2(183.33331, 50.666656)
+scale = Vector2(1.5, 1.5)
+shape = SubResource("RectangleShape2D_272bh")
+
+[node name="Node2D2" type="Node2D" parent="platform22" unique_id=2006088654]
+position = Vector2(-244.66669, 2.666687)
+scale = Vector2(0.75, 0.65)
+
+[node name="DarkCastleTileset2" type="Sprite2D" parent="platform22/Node2D2" unique_id=844312939]
+position = Vector2(502.6667, 74.52563)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="DarkCastleTileset6" type="Sprite2D" parent="platform22/Node2D2" unique_id=69888008]
+position = Vector2(592.44446, 74.52563)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="DarkCastleTileset8" type="Sprite2D" parent="platform22/Node2D2" unique_id=1271509397]
+position = Vector2(638.6666, 74.525635)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="DarkCastleTileset7" type="Sprite2D" parent="platform22/Node2D2" unique_id=1325891484]
+position = Vector2(547.1111, 74.52563)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="platform23" type="StaticBody2D" parent="." unique_id=1854702309]
+position = Vector2(3089.0002, 806.00006)
+scale = Vector2(1.5, 1.5)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="platform23" unique_id=421212132]
+position = Vector2(183.33331, 50.666656)
+scale = Vector2(1.5, 1.5)
+shape = SubResource("RectangleShape2D_272bh")
+
+[node name="Node2D2" type="Node2D" parent="platform23" unique_id=790128864]
+position = Vector2(-244.66669, 2.666687)
+scale = Vector2(0.75, 0.65)
+
+[node name="DarkCastleTileset2" type="Sprite2D" parent="platform23/Node2D2" unique_id=936978403]
+position = Vector2(502.6667, 74.52563)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="DarkCastleTileset6" type="Sprite2D" parent="platform23/Node2D2" unique_id=1079675600]
+position = Vector2(592.44446, 74.52563)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="DarkCastleTileset8" type="Sprite2D" parent="platform23/Node2D2" unique_id=612736193]
+position = Vector2(638.6666, 74.525635)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="DarkCastleTileset7" type="Sprite2D" parent="platform23/Node2D2" unique_id=2137134404]
+position = Vector2(547.1111, 74.52563)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="platform24" type="StaticBody2D" parent="." unique_id=403027348]
+position = Vector2(3362, 728)
+scale = Vector2(1.5, 1.5)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="platform24" unique_id=70817253]
+position = Vector2(166, 50.666656)
+scale = Vector2(1.5, 1.5)
+shape = SubResource("RectangleShape2D_5vw27")
+
+[node name="Node2D2" type="Node2D" parent="platform24" unique_id=365793484]
+position = Vector2(-244.66669, 2.666687)
+scale = Vector2(0.75, 0.65)
+
+[node name="DarkCastleTileset2" type="Sprite2D" parent="platform24/Node2D2" unique_id=1206446474]
+position = Vector2(502.6667, 74.52563)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="DarkCastleTileset6" type="Sprite2D" parent="platform24/Node2D2" unique_id=1439884158]
+position = Vector2(592.44446, 74.52563)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="DarkCastleTileset7" type="Sprite2D" parent="platform24/Node2D2" unique_id=256140771]
+position = Vector2(547.1111, 74.52563)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="platform25" type="StaticBody2D" parent="." unique_id=452539454]
+position = Vector2(3702.0002, 661)
+scale = Vector2(1.5, 1.5)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="platform25" unique_id=1977151957]
+position = Vector2(55.292023, 50.262833)
+scale = Vector2(1.5, 1.5)
+shape = SubResource("RectangleShape2D_4c57u")
+
+[node name="DarkCastleTileset3" type="Sprite2D" parent="platform25" unique_id=543079687]
+position = Vector2(38, 49.99994)
+scale = Vector2(0.74999976, 0.65248275)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="DarkCastleTileset8" type="Sprite2D" parent="platform25" unique_id=1581324552]
+position = Vector2(73.33333, 50.00002)
+scale = Vector2(0.74999976, 0.65248275)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="platform26" type="StaticBody2D" parent="." unique_id=1061817754]
+position = Vector2(3581, 567)
+scale = Vector2(1.5, 1.5)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="platform26" unique_id=1852573216]
+position = Vector2(38.333496, 50.262817)
+scale = Vector2(1.5, 1.5)
+shape = SubResource("RectangleShape2D_dg77c")
+
+[node name="DarkCastleTileset3" type="Sprite2D" parent="platform26" unique_id=1067726469]
+position = Vector2(38, 49.99994)
+scale = Vector2(0.74999976, 0.65248275)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="platform27" type="StaticBody2D" parent="." unique_id=1861634491]
+position = Vector2(3195.0002, 596)
+scale = Vector2(1.5, 1.5)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="platform27" unique_id=1745488714]
+position = Vector2(55.292023, 50.262833)
+scale = Vector2(1.5, 1.5)
+shape = SubResource("RectangleShape2D_4c57u")
+
+[node name="DarkCastleTileset3" type="Sprite2D" parent="platform27" unique_id=295222504]
+position = Vector2(38, 49.99994)
+scale = Vector2(0.74999976, 0.65248275)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="DarkCastleTileset8" type="Sprite2D" parent="platform27" unique_id=1142455995]
+position = Vector2(73.33333, 50.00002)
+scale = Vector2(0.74999976, 0.65248275)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="platform28" type="StaticBody2D" parent="." unique_id=344567676]
+position = Vector2(2956, 382)
+scale = Vector2(1.5, 1.5)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="platform28" unique_id=2046635901]
+position = Vector2(166, 50.666656)
+scale = Vector2(1.5, 1.5)
+shape = SubResource("RectangleShape2D_5vw27")
+
+[node name="Node2D2" type="Node2D" parent="platform28" unique_id=1949421504]
+position = Vector2(-244.66669, 2.666687)
+scale = Vector2(0.75, 0.65)
+
+[node name="DarkCastleTileset2" type="Sprite2D" parent="platform28/Node2D2" unique_id=541984776]
+position = Vector2(502.6667, 74.52563)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="DarkCastleTileset6" type="Sprite2D" parent="platform28/Node2D2" unique_id=41971644]
+position = Vector2(592.44446, 74.52563)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="DarkCastleTileset7" type="Sprite2D" parent="platform28/Node2D2" unique_id=1926374936]
+position = Vector2(547.1111, 74.52563)
+texture = SubResource("CompressedTexture2D_272bh")
+
+[node name="coin1" parent="." unique_id=210770230 groups=["coins"] instance=ExtResource("5_k65ib")]
+position = Vector2(791, 705)
+scale = Vector2(2, 2)
+
+[node name="coin2" parent="." unique_id=1598636863 groups=["coins"] instance=ExtResource("5_k65ib")]
+position = Vector2(899, 705)
+scale = Vector2(2, 2)
+
+[node name="coin3" parent="." unique_id=359310074 groups=["coins"] instance=ExtResource("5_k65ib")]
+position = Vector2(1006, 705)
+scale = Vector2(2, 2)
+
+[node name="coin4" parent="." unique_id=396688292 groups=["coins"] instance=ExtResource("5_k65ib")]
+position = Vector2(1368, 761)
+scale = Vector2(2, 2)
+
+[node name="coin5" parent="." unique_id=1052678742 groups=["coins"] instance=ExtResource("5_k65ib")]
+position = Vector2(1524, 763)
+scale = Vector2(2, 2)
+
+[node name="coin6" parent="." unique_id=907612068 groups=["coins"] instance=ExtResource("5_k65ib")]
+position = Vector2(3593, 235)
+scale = Vector2(2, 2)
+
+[node name="coin7" parent="." unique_id=1806087779 groups=["coins"] instance=ExtResource("5_k65ib")]
+position = Vector2(1750, 650)
+scale = Vector2(2, 2)
+
+[node name="coin8" parent="." unique_id=294350561 groups=["coins"] instance=ExtResource("5_k65ib")]
+position = Vector2(1994, 556)
+scale = Vector2(2, 2)
+
+[node name="coin9" parent="." unique_id=1098178860 groups=["coins"] instance=ExtResource("5_k65ib")]
+position = Vector2(1448, 534)
+scale = Vector2(2, 2)
+
+[node name="coin10" parent="." unique_id=856479868 groups=["coins"] instance=ExtResource("5_k65ib")]
+position = Vector2(339, 810)
+scale = Vector2(2, 2)
+
+[node name="coin11" parent="." unique_id=1467584147 groups=["coins"] instance=ExtResource("5_k65ib")]
+position = Vector2(3477, 496)
+scale = Vector2(2, 2)
+
+[node name="coin12" parent="." unique_id=1407942997 groups=["coins"] instance=ExtResource("5_k65ib")]
+position = Vector2(1182, 442)
+scale = Vector2(2, 2)
+
+[node name="coin13" parent="." unique_id=137230530 groups=["coins"] instance=ExtResource("5_k65ib")]
+position = Vector2(1025, 443)
+scale = Vector2(2, 2)
+
+[node name="coin14" parent="." unique_id=1701500677 groups=["coins"] instance=ExtResource("5_k65ib")]
+position = Vector2(624, 255)
+scale = Vector2(2, 2)
+
+[node name="coin15" parent="." unique_id=1126545280 groups=["coins"] instance=ExtResource("5_k65ib")]
+position = Vector2(2150, 557)
+scale = Vector2(2, 2)
+
+[node name="coin16" parent="." unique_id=688021829 groups=["coins"] instance=ExtResource("5_k65ib")]
+position = Vector2(2383, 437)
+scale = Vector2(2, 2)
+
+[node name="coin17" parent="." unique_id=708348818 groups=["coins"] instance=ExtResource("5_k65ib")]
+position = Vector2(2600, 665)
+scale = Vector2(2, 2)
+
+[node name="coin18" parent="." unique_id=147311144 groups=["coins"] instance=ExtResource("5_k65ib")]
+position = Vector2(2392, 757)
+scale = Vector2(2, 2)
+
+[node name="coin19" parent="." unique_id=1039700410 groups=["coins"] instance=ExtResource("5_k65ib")]
+position = Vector2(493, 810)
+scale = Vector2(2, 2)
+
+[node name="coin20" parent="." unique_id=1620946997 groups=["coins"] instance=ExtResource("5_k65ib")]
+position = Vector2(2689, 368)
+scale = Vector2(2, 2)
+
+[node name="coin21" parent="." unique_id=2107382556 groups=["coins"] instance=ExtResource("5_k65ib")]
+position = Vector2(2894, 363)
+scale = Vector2(2, 2)
+
+[node name="coin22" parent="." unique_id=1087748203 groups=["coins"] instance=ExtResource("5_k65ib")]
+position = Vector2(1772, 239)
+scale = Vector2(2, 2)
+
+[node name="coin23" parent="." unique_id=1277838241 groups=["coins"] instance=ExtResource("5_k65ib")]
+position = Vector2(1921, 240)
+scale = Vector2(2, 2)
+
+[node name="coin24" parent="." unique_id=1684325933 groups=["coins"] instance=ExtResource("5_k65ib")]
+position = Vector2(3759, 110)
+scale = Vector2(2, 2)
+
+[node name="coin25" parent="." unique_id=391100994 groups=["coins"] instance=ExtResource("5_k65ib")]
+position = Vector2(3435, 235)
+scale = Vector2(2, 2)
+
+[node name="coin26" parent="." unique_id=8902388 groups=["coins"] instance=ExtResource("5_k65ib")]
+position = Vector2(3784, 660)
+scale = Vector2(2, 2)
+
+[node name="coin27" parent="." unique_id=1242930429 groups=["coins"] instance=ExtResource("5_k65ib")]
+position = Vector2(3611, 734)
+scale = Vector2(2, 2)
+
+[node name="coin28" parent="." unique_id=1984786317 groups=["coins"] instance=ExtResource("5_k65ib")]
+position = Vector2(3364, 823)
+scale = Vector2(2, 2)
+
+[node name="coin29" parent="." unique_id=88883552 groups=["coins"] instance=ExtResource("5_k65ib")]
+position = Vector2(3000, 725)
+scale = Vector2(2, 2)
+
+[node name="coin30" parent="." unique_id=1976768699 groups=["coins"] instance=ExtResource("5_k65ib")]
+position = Vector2(3197, 377)
+scale = Vector2(2, 2)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=115955667]
+
+[node name="TimerLabel" type="Label" parent="CanvasLayer" unique_id=595204262]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 685.0
+offset_top = -536.0
+offset_right = 961.0
+offset_bottom = -474.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("6_wscrc")
+theme_override_font_sizes/font_size = 60
+text = "Temps : 00:00"
+
+[node name="CoinLabel" type="Label" parent="CanvasLayer" unique_id=1182455616]
+offset_right = 40.0
+offset_bottom = 23.0
+theme_override_fonts/font = ExtResource("6_wscrc")
+theme_override_font_sizes/font_size = 60
+text = "Pieces : 0"
+
+[node name="PauseMenu" type="CanvasLayer" parent="." unique_id=1833319433]
+process_mode = 3
+script = ExtResource("7_mswub")
+
+[node name="PausePanel" type="Control" parent="PauseMenu" unique_id=679995751]
+visible = false
+layout_mode = 3
+anchor_left = 25.656002
+anchor_top = 14.389001
+anchor_right = 25.656002
+anchor_bottom = 14.389001
+offset_left = -49199.523
+offset_top = -15237.121
+offset_right = -47399.523
+offset_bottom = -14487.121
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(200, 150)
+
+[node name="Background" type="ColorRect" parent="PauseMenu/PausePanel" unique_id=651059256]
+layout_mode = 0
+offset_left = -4.0
+offset_top = -33.0
+offset_right = 1818.0
+offset_bottom = 764.0
+color = Color(0, 0, 0, 0.60784316)
+
+[node name="PauseButtons" type="VBoxContainer" parent="PauseMenu/PausePanel" unique_id=444600763]
+layout_mode = 0
+offset_left = 590.0
+offset_top = 180.0
+offset_right = 1190.0
+offset_bottom = 530.0
+pivot_offset = Vector2(200, 150)
+alignment = 1
+
+[node name="ResumeButton" type="Button" parent="PauseMenu/PausePanel/PauseButtons" unique_id=664858935]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("6_wscrc")
+theme_override_font_sizes/font_size = 75
+theme_override_styles/normal = SubResource("StyleBoxFlat_272bh")
+theme_override_styles/hover = SubResource("StyleBoxFlat_5vw27")
+text = "Reprendre"
+
+[node name="OptionsButton" type="Button" parent="PauseMenu/PausePanel/PauseButtons" unique_id=612466477]
+layout_mode = 2
+theme = SubResource("Theme_7mycd")
+theme_override_fonts/font = ExtResource("6_wscrc")
+theme_override_font_sizes/font_size = 75
+theme_override_styles/hover = SubResource("StyleBoxFlat_ryguw")
+text = "Options"
+
+[node name="QuitButton" type="Button" parent="PauseMenu/PausePanel/PauseButtons" unique_id=1932023566]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("6_wscrc")
+theme_override_font_sizes/font_size = 75
+theme_override_styles/normal = SubResource("StyleBoxFlat_vivmo")
+theme_override_styles/hover = SubResource("StyleBoxFlat_d13ii")
+text = "Quitter"
+
+[node name="MainMenuButton" type="Button" parent="PauseMenu/PausePanel/PauseButtons" unique_id=1946067224]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("6_wscrc")
+theme_override_font_sizes/font_size = 75
+theme_override_styles/hover = SubResource("StyleBoxFlat_4c57u")
+text = "Menu principal"
+
+[node name="VolumeContainer" type="Control" parent="PauseMenu/PausePanel" unique_id=1138947899]
+visible = false
+anchors_preset = 0
+offset_left = 183.0
+offset_top = 195.0
+offset_right = 409.0
+offset_bottom = 406.0
+
+[node name="HSlider" type="HSlider" parent="PauseMenu/PausePanel/VolumeContainer" unique_id=18604957]
+layout_mode = 0
+offset_left = 368.0
+offset_top = 158.0
+offset_right = 1405.0
+offset_bottom = 174.0
+size_flags_vertical = 4
+value = 30.0
+
+[node name="VolumeLabel" type="Label" parent="PauseMenu/PausePanel/VolumeContainer" unique_id=381173467]
+layout_mode = 0
+offset_left = -21.0
+offset_top = 130.0
+offset_right = 1433.0
+offset_bottom = 206.0
+theme_override_fonts/font = ExtResource("6_wscrc")
+theme_override_font_sizes/font_size = 75
+theme_override_styles/normal = SubResource("StyleBoxFlat_8566w")
+text = "Volume"
+
+[node name="ControlsContainer" type="Control" parent="PauseMenu/PausePanel" unique_id=1118137222]
+visible = false
+anchors_preset = 0
+offset_left = 133.0
+offset_top = 236.0
+offset_right = 1662.0
+offset_bottom = 565.0
+
+[node name="LeftKeyButton" type="Button" parent="PauseMenu/PausePanel/ControlsContainer" unique_id=799858470]
+layout_mode = 0
+offset_top = 8.0
+offset_right = 1529.0
+offset_bottom = 84.0
+theme_override_constants/line_spacing = 3
+theme_override_fonts/font = ExtResource("6_wscrc")
+theme_override_font_sizes/font_size = 75
+theme_override_styles/normal = SubResource("StyleBoxFlat_efxa6")
+text = "Gauche                                                                          A"
+icon_alignment = 1
+
+[node name="RightKeyButton" type="Button" parent="PauseMenu/PausePanel/ControlsContainer" unique_id=460575133]
+layout_mode = 0
+offset_top = 88.0
+offset_right = 1529.0
+offset_bottom = 164.0
+theme_override_fonts/font = ExtResource("6_wscrc")
+theme_override_font_sizes/font_size = 75
+theme_override_styles/normal = SubResource("StyleBoxFlat_dg77c")
+text = "Droite                                                                           D"
+icon_alignment = 1
+
+[node name="JumpKeyButton" type="Button" parent="PauseMenu/PausePanel/ControlsContainer" unique_id=636839130]
+layout_mode = 0
+offset_top = 168.0
+offset_right = 1529.0
+offset_bottom = 240.0
+theme_override_fonts/font = ExtResource("6_wscrc")
+theme_override_font_sizes/font_size = 70
+theme_override_styles/normal = SubResource("StyleBoxFlat_ycdy4")
+text = "Saut                                                                           Espace"
+icon_alignment = 1
+
+[node name="RetourButton" type="Button" parent="PauseMenu/PausePanel" unique_id=876455646]
+visible = false
+layout_mode = 0
+offset_left = 62.0
+offset_top = 649.0
+offset_right = 306.0
+offset_bottom = 740.0
+theme_override_fonts/font = ExtResource("6_wscrc")
+theme_override_font_sizes/font_size = 75
+theme_override_styles/normal = SubResource("StyleBoxFlat_w48qg")
+theme_override_styles/hover = SubResource("StyleBoxFlat_1u8w0")
+text = "Retour"
+
+[node name="OptionsPanel" type="Panel" parent="PauseMenu/PausePanel" unique_id=955435947]
+visible = false
+layout_mode = 0
+offset_left = 590.0
+offset_top = 523.0
+offset_right = 1190.0
+offset_bottom = 523.0
+
+[node name="VolumeButton" type="Button" parent="PauseMenu/PausePanel/OptionsPanel" unique_id=1033290063]
+layout_mode = 0
+offset_left = -436.0
+offset_top = -484.0
+offset_right = -125.0
+offset_bottom = -403.0
+theme_override_fonts/font = ExtResource("6_wscrc")
+theme_override_font_sizes/font_size = 80
+theme_override_styles/normal = SubResource("StyleBoxFlat_yaehf")
+text = "Volume"
+
+[node name="ControlsButton" type="Button" parent="PauseMenu/PausePanel/OptionsPanel" unique_id=1867350549]
+layout_mode = 0
+offset_left = 696.0
+offset_top = -484.0
+offset_right = 1044.0
+offset_bottom = -403.0
+theme_override_fonts/font = ExtResource("6_wscrc")
+theme_override_font_sizes/font_size = 80
+theme_override_styles/normal = SubResource("StyleBoxFlat_074og")
+text = "Controles"
+
+[node name="VictoryScreen" type="CanvasLayer" parent="." unique_id=1595525852]
+process_mode = 3
+visible = false
+
+[node name="ColorRect" type="ColorRect" parent="VictoryScreen" unique_id=107423864]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.52156866)
+
+[node name="TimeLabel" type="Label" parent="VictoryScreen/ColorRect" unique_id=2088387555]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -230.5
+offset_top = 248.0
+offset_right = 230.5
+offset_bottom = 350.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("6_wscrc")
+theme_override_font_sizes/font_size = 100
+text = "Temps : 00:00"
+
+[node name="VictoryLabel" type="Label" parent="VictoryScreen/ColorRect" unique_id=1644523217]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -335.0
+offset_top = 120.0
+offset_right = 335.0
+offset_bottom = 303.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("6_wscrc")
+theme_override_font_sizes/font_size = 180
+text = "Victoire !!"
+
+[node name="VictoryButtons" type="VBoxContainer" parent="VictoryScreen/ColorRect" unique_id=1251039688]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -217.5
+offset_top = -71.0
+offset_right = 217.5
+offset_bottom = 221.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ReplayButton" type="Button" parent="VictoryScreen/ColorRect/VictoryButtons" unique_id=1899713317]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("6_wscrc")
+theme_override_font_sizes/font_size = 70
+text = "Rejouer"
+
+[node name="ScoresButton" type="Button" parent="VictoryScreen/ColorRect/VictoryButtons" unique_id=1493715984]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("6_wscrc")
+theme_override_font_sizes/font_size = 70
+text = "Tableau des scores"
+
+[node name="MainMenuButton2" type="Button" parent="VictoryScreen/ColorRect/VictoryButtons" unique_id=85362912]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("6_wscrc")
+theme_override_font_sizes/font_size = 70
+text = "Menu Principal"
+
+[node name="QuitButton2" type="Button" parent="VictoryScreen/ColorRect/VictoryButtons" unique_id=1483459484]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("6_wscrc")
+theme_override_font_sizes/font_size = 70
+text = "Quitter"
+
+[node name="ScoresPanel" type="Panel" parent="VictoryScreen/ColorRect" unique_id=1516546273]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="ScoresTitle" type="Label" parent="VictoryScreen/ColorRect/ScoresPanel" unique_id=238183363]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = 670.0
+offset_top = 334.0
+offset_right = 1219.0
+offset_bottom = 426.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("6_wscrc")
+theme_override_font_sizes/font_size = 90
+text = "Meilleurs Temps"
+
+[node name="ScoresList" type="VBoxContainer" parent="VictoryScreen/ColorRect/ScoresPanel" unique_id=1716110451]
+layout_mode = 0
+offset_left = 697.0
+offset_top = 414.0
+offset_right = 1215.0
+offset_bottom = 713.0
+
+[node name="BackButton" type="Button" parent="VictoryScreen/ColorRect/ScoresPanel" unique_id=953106235]
+layout_mode = 0
+offset_left = 865.0
+offset_top = 703.0
+offset_right = 1055.0
+offset_bottom = 783.0
+theme_override_fonts/font = ExtResource("6_wscrc")
+theme_override_font_sizes/font_size = 70
+text = "Retour"
+
+[connection signal="pressed" from="PauseMenu/PausePanel/PauseButtons/ResumeButton" to="." method="_on_resume_button_pressed"]
+[connection signal="pressed" from="PauseMenu/PausePanel/PauseButtons/ResumeButton" to="PauseMenu" method="_on_resume_button_pressed"]
+[connection signal="pressed" from="PauseMenu/PausePanel/PauseButtons/OptionsButton" to="." method="_on_options_button_pressed"]
+[connection signal="pressed" from="PauseMenu/PausePanel/PauseButtons/QuitButton" to="." method="_on_quit_button_pressed"]
+[connection signal="pressed" from="PauseMenu/PausePanel/PauseButtons/MainMenuButton" to="." method="_on_main_menu_button_pressed"]
+[connection signal="pressed" from="PauseMenu/PausePanel/RetourButton" to="." method="_on_retour_button_pressed"]
+[connection signal="pressed" from="PauseMenu/PausePanel/OptionsPanel/VolumeButton" to="." method="_on_volume_button_pressed"]
+[connection signal="pressed" from="PauseMenu/PausePanel/OptionsPanel/ControlsButton" to="." method="_on_controls_button_pressed"]
+[connection signal="pressed" from="VictoryScreen/ColorRect/VictoryButtons/ReplayButton" to="." method="_on_replay_button_pressed"]
+[connection signal="pressed" from="VictoryScreen/ColorRect/VictoryButtons/ScoresButton" to="." method="_on_scores_button_pressed"]
+[connection signal="pressed" from="VictoryScreen/ColorRect/VictoryButtons/MainMenuButton2" to="." method="_on_main_menu_button_2_pressed"]
+[connection signal="pressed" from="VictoryScreen/ColorRect/VictoryButtons/QuitButton2" to="." method="_on_quit_button_2_pressed"]
+[connection signal="pressed" from="VictoryScreen/ColorRect/ScoresPanel/BackButton" to="." method="_on_back_button_pressed"]
